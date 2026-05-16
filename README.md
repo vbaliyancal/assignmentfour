@@ -12,14 +12,14 @@ Both problems focus on optimization, mathematical reasoning, and efficient compu
 
 ---
 
-# 1️. Problem 71 – Farey Fraction
+# 1. Problem 71 – Farey Fraction
 
-##  Problem Statement
+## Problem Statement
 Find the numerator of the fraction immediately to the left of `3/7` in the Farey sequence of order `1,000,000`.
 
 ---
 
-##  Approach Used
+## Approach Used
 The solution is based on the **Farey Neighbour Property** from number theory.
 
 Two approaches are implemented:
@@ -34,18 +34,22 @@ The optimized solution uses:
 ---
 
 ## ▶ Run Command
+
 ```bash
 python problem71_farey_fraction.py
+```
+
+---
 
 # Output 1
 
 ![output](pictures/prob1.png)
 
+---
 
+# 2. Counter Puzzle Problem
 
-# 2️. Counter Puzzle Problem
-
-##  Problem Statement
+## Problem Statement
 A row contains red and blue counters separated by one empty square.  
 Counters can slide or hop according to the given rules.
 
@@ -59,7 +63,7 @@ is a triangular number, and calculate the sum of the first 40 such values.
 
 ---
 
-##  Approach Used
+## Approach Used
 The problem is mathematically reduced to a **Generalized Pell Equation**.
 
 The implementation includes:
@@ -69,8 +73,14 @@ The implementation includes:
 
 ---
 
-##  Run Command
+## ▶ Run Command
+
 ```bash
 python problem_counter_puzzle.py
+```
+
+---
+
+# Output 2
 
 ![output](pictures/prob2.png)
